@@ -1,0 +1,28 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+/* eliminar margenes y padding */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    height: 100%;
+    font-size: 62.5%;
+    -webkit-text-size-adjust: 100%;
+    
+}
+
+a{
+    text-decoration: none; 
+}
+
+ul,
+ol,
+summary{
+    list-style: none;
+}
